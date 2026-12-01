@@ -24,9 +24,7 @@ Passionate about Software Engineering, Full-Stack Development, Artificial Intell
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=sayansarkar3504-cmd&label=PROFILE+VIEWS&color=2563EB&style=for-the-badge"/>
-<img src="https://img.shields.io/github/followers/sayansarkar3504-cmd?label=Followers&style=for-the-badge&color=0A66C2"/>
-<img src="https://img.shields.io/github/stars/sayansarkar3504-cmd?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=yellow&label=Total%20Stars"/>
+
 
 </div>
 
